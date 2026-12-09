@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="above-water"><rect width="512" height="340"/></clipPath>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#12141F"/>
+  <g transform="translate(0 -28)">
+    <!-- hippo head in profile, facing right, built from primitives -->
+    <g fill="#FF8FAB" clip-path="url(#above-water)">
+      <circle cx="132" cy="178" r="20"/>
+      <circle cx="180" cy="262" r="94"/>
+      <circle cx="240" cy="180" r="34"/>
+      <rect x="180" y="196" width="182" height="156"/>
+      <circle cx="358" cy="264" r="80"/>
+    </g>
+    <!-- cutouts: eye, nostril, mouth -->
+    <g fill="#12141F">
+      <circle cx="246" cy="180" r="14"/>
+      <ellipse cx="398" cy="212" rx="11" ry="7" transform="rotate(30 398 212)"/>
+      <rect x="322" y="290" width="130" height="16" rx="8"/>
+    </g>
+    <!-- water -->
+    <g stroke="#3FD0D8" stroke-width="22" stroke-linecap="round">
+      <path d="M88 374 H424"/>
+      <path d="M144 420 H368"/>
+    </g>
+  </g>
+</svg>
